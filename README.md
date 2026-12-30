@@ -17,22 +17,22 @@ I build backend and full-stack systems with **Java**, **Spring Boot**, and **Ang
 
 **Languages**
 <p>
-<img src="./assets/stack/chips/java.svg" alt="Java" />
-<img src="./assets/stack/chips/typescript.svg" alt="TypeScript" />
-<img src="./assets/stack/chips/javascript.svg" alt="JavaScript" />
-<img src="./assets/stack/chips/rust.svg" alt="Rust" />
-<img src="./assets/stack/chips/kotlin.svg" alt="Kotlin" />
-<img src="./assets/stack/chips/csharp.svg" alt="C#" />
+<img src="./assets/stack/chips/java-v2.svg" alt="Java" />
+<img src="./assets/stack/chips/typescript-v2.svg" alt="TypeScript" />
+<img src="./assets/stack/chips/javascript-v2.svg" alt="JavaScript" />
+<img src="./assets/stack/chips/rust-v2.svg" alt="Rust" />
+<img src="./assets/stack/chips/kotlin-v2.svg" alt="Kotlin" />
+<img src="./assets/stack/chips/csharp-v2.svg" alt="C#" />
 </p>
 
 **Backend**
 <p>
-<img src="./assets/stack/chips/spring.svg" alt="Spring Boot" />
+<img src="./assets/stack/chips/spring-v2.svg" alt="Spring Boot" />
 </p>
 
 **Frontend**
 <p>
-<img src="./assets/stack/chips/angular.svg" alt="Angular" />
+<img src="./assets/stack/chips/angular-v2.svg" alt="Angular" />
 </p>
 
 **AI**

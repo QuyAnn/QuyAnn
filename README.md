@@ -49,6 +49,7 @@ I build backend and full-stack systems with **Java**, **Spring Boot**, and **Ang
 <img src="./assets/stack/chips/gha.svg" alt="GitHub Actions" />
 <img src="./assets/stack/chips/gitlab.svg" alt="GitLab" />
 <img src="./assets/stack/chips/docker.svg" alt="Docker" />
+<img src="./assets/stack/chips/cloudflare.svg" alt="Cloudflare" />
 <img src="./assets/stack/chips/maven.svg" alt="Maven" />
 </p>
 

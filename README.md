@@ -35,6 +35,23 @@ I build backend and full-stack systems with **Java**, **Spring Boot**, and **Ang
 <img src="./assets/stack/chips/angular.svg" alt="Angular" />
 </p>
 
+**AI**
+<p>
+<img src="./assets/stack/chips/claude.svg" alt="Claude" />
+<img src="./assets/stack/chips/openai.svg" alt="ChatGPT / Codex" />
+<img src="./assets/stack/chips/cursor.svg" alt="Cursor" />
+<img src="./assets/stack/chips/grok.svg" alt="Grok" />
+</p>
+
+**DevOps**
+<p>
+<img src="./assets/stack/chips/git.svg" alt="Git" />
+<img src="./assets/stack/chips/gha.svg" alt="GitHub Actions" />
+<img src="./assets/stack/chips/gitlab.svg" alt="GitLab" />
+<img src="./assets/stack/chips/docker.svg" alt="Docker" />
+<img src="./assets/stack/chips/maven.svg" alt="Maven" />
+</p>
+
 <h2 align="left">GitHub Stats</h2>
 
 <div align="left">
